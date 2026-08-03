@@ -3,9 +3,9 @@ from datetime import datetime, timedelta
 import subprocess
 import random
 
-# Set start date to day after last commit (2026-07-14) and end date to today
-start = datetime(2026, 7, 15, 9, 0)  # Start at 9 AM
-end = datetime(2026, 7, 28, 23, 0)   # End at 11 PM today
+# Set start date to day after the last contribution commit and end date to today
+start = datetime(2026, 7, 29, 9, 0)  # Start at 9 AM
+end = datetime(2026, 8, 3, 23, 0)    # End at 11 PM today
 
 current = start
 
@@ -37,3 +37,6 @@ while current <= end:
     current += timedelta(days=1)
 
 print("Done")
+
+
+
