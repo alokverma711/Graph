@@ -4,8 +4,8 @@ import subprocess
 import random
 
 # Set start date to day after the last contribution commit and end date to today
-start = datetime(2026, 7, 29, 9, 0)  # Start at 9 AM
-end = datetime(2026, 8, 3, 23, 0)    # End at 11 PM today
+start = datetime(2026, 8, 4, 9, 0)  # Start at 9 AM
+end = datetime(2026, 8, 13, 23, 0)   # End at 11 PM today
 
 current = start
 
